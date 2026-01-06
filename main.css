@@ -1,0 +1,48 @@
+body{
+  font-family: 'Hanken Grotesk';
+}
+
+.section{
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #EBE1D1;
+}
+
+.clip-btn-primary{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 32px;
+  color: #EBE1D1;
+  background-color: #0D4715;
+  overflow: hidden;
+  border-radius: 20px;
+
+}
+
+.clip-btn-secondary{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 32px;
+  color: #272624;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #4a55b4ff;
+  background-color: transparent;
+  transition: all 0.3s;
+}
+
+
+.clip-btn-secondary:hover{
+  color: #EBE1D1;
+}
+
+
+.full{
+  border-radius: 999px;
+}
